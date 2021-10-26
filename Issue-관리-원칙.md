@@ -7,7 +7,7 @@ Issue 관리 원칙에 대해 간단하게 설명합니다.
 * 파일 공유시, 파일 명과 확장 명을 기재합니다. 또한, HWP의 공유는 지양합니다. 부득이하게 공유시 PDF를 첨부할 것.
 
 ## Bug 
-Bug 태그는 Project 테스트 중에 작동되지 않는 부분을 공유하는 공간입니다. Error StackTrace를 첨부하여 작성합니다. 
+Bug 태그는 Project 테스트 중에 작동되지 않는 부분을 공유하는 공간입니다. Error StackTrace를 첨부하여 작성합니다.  
 이후, 수정 완료 시 Commit 할 때 Issue의 고유 번호를 태그하여 자동으로 참조가 될 수 있도록 조치해주시고, 해결되어 Issue를 닫을 때에는 Commit의 ID를 지정하여 해결하였다고 멘트하고, 닫습니다.
 
 ## Documentation
