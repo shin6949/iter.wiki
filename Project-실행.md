@@ -6,7 +6,8 @@ Project를 실행시키는 방법에 대해서 다룹니다.
 * IDE: intelliJ IDEA
 * JDK: [Microsoft JDK 11.0.12](https://docs.microsoft.com/en-us/java/openjdk/download)
 
-## 환경 변수 일람
+## 환경 변수
+이 앱을 실행할 때에는 환경 변수를 설정하여, 실행하여야 에러가 생기지 않습니다.
 * DB_URL: 연결할 DB의 URL
 * DB_USER: 연결할 DB의 Username
 * DB_PASSWORD: 연결할 DB의 Password
