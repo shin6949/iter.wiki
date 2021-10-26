@@ -3,7 +3,7 @@ Project를 실행시키는 방법에 대해서 다룹니다.
 ## 실행 환경
 실행 환경을 아래와 같이 통일하여 문제가 생기지 않도록 합니다. 
 * OS: Windows 10, macOS Big Sur
-* IDE: intelliJ IDEA
+* IDE: [intelliJ IDEA Ultimate](https://www.jetbrains.com/ko-kr/idea/download)
 * JDK: [Microsoft JDK 11.0.12](https://docs.microsoft.com/en-us/java/openjdk/download)
 
 ## 환경 변수
