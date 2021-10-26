@@ -1,4 +1,10 @@
-Project를 실행할 때에는 환경 변수를 설정해야 이를 읽고 구성할 수 있습니다. 아래 내용을 참고하여 진행하시기 바랍니다.
+Project를 실행시키는 방법에 대해서 다룹니다.
+
+## 실행 환경
+실행 환경을 아래와 같이 통일하여 문제가 생기지 않도록 합니다. 
+* OS: Windows 10, macOS Big Sur
+* IDE: intelliJ IDEA
+* JDK: [Microsoft JDK 11.0.12](https://docs.microsoft.com/en-us/java/openjdk/download)
 
 ## 환경 변수 일람
 * DB_URL: 연결할 DB의 URL
