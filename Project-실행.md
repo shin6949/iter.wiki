@@ -11,7 +11,6 @@ Project를 실행시키는 방법에 대해서 다룹니다.
 * DB_URL: 연결할 DB의 URL
 * DB_USER: 연결할 DB의 Username
 * DB_PASSWORD: 연결할 DB의 Password
-* WEBAPP_PREFIX: webapp이 Sub-Directory로 설정되어 있는 경우 /로 시작하여 입력합니다. 만일, 설정이 없다면 공란으로 비워둡니다.
 * AZURE_CONNECT_STRING: Azure Blob Storage의 Connect String을 입력합니다.
 * COS_SECRET: OAuth Token 암호화 키를 입력합니다.
 * AZURE_BLOB_URL: Azure Blob Storage의 URL을 입력합니다.
